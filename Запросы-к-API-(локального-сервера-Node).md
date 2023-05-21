@@ -69,13 +69,14 @@ Content-Type: application/json
 
 #### Создание форума
 
-uri: `forums`\
-method: `POST`
-
 **Запрос**
+
 ```json
 {
-    "name": "Название форума"
+    "method": "forum.create",
+    "data": {
+        "name": "Название форума"
+    }
 }
 ```
 **Ответ**
@@ -87,13 +88,14 @@ method: `POST`
 
 #### Удаление форума
 
-uri: `forums`\
-method: `DELETE`
-
 **Запрос**
+
 ```json
 {
-    "id": 1
+    "method": "forum.delete",
+    "data": {
+        "id": 1
+    }
 }
 ```
 **Ответ**
@@ -106,12 +108,14 @@ method: `DELETE`
 
 #### Список форумов
 
-uri: `forums`\
-method: `GET`
+Список форумов (сверху недавно созданные).
 
 **Запрос**
 ```json
-{}
+{
+    "method": "forum.list",
+    "data": {}
+}
 ```
 **Ответ**
 ```json
@@ -133,12 +137,16 @@ method: `GET`
 
 #### Список топиков форума
 
-uri: `forums/{id}/topics`\
-method: `GET`
+Список топиков форума (сверху недавно обновлённые).
 
 **Запрос**
 ```json
-{}
+{
+    "method": "forum.topics",
+    "data": {
+        "id": 1
+    }
+}
 ```
 **Ответ**
 ```json
