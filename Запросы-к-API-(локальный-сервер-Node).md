@@ -316,12 +316,37 @@ Content-Type: application/json
 ```json
 {
     "data": [
-        {
-            данные сообщения,
-            "reactions": [реакции на сообщение],
-            "user_reaction": [реакция текущего пользователя],
-        }
+      {
+        "id": 10,
+        "user_id": 1,
+        "text": "Текст сообщения",
+        "topic_id": 2,
+        "parent_message_id": 3,
+        "created_at": 232323232,
+        "user": {
+          "id": 1,
+          "login": "john_doe",
+          "display_name": "John Doe",
+          "avatar": "https://example.com/avatar.png"
+        },
+        "reactions": [
+          {
+            "reaction_id": 1,
+            "count": 5
+          },
+          {
+            "reaction_id": 2,
+            "count": 3
+          }
+        ],
+        "user_reaction": {
+            "message_id": 10,
+            "user_id": 1,
+            "reaction_id": 2
+          }
+      }
     ]
+  }
 }
 ```
 
