@@ -67,7 +67,12 @@ Content-Type: application/json
 **Ответ**
 ```json
 {
-    "data": {данные форума}
+    "data": {
+        "id": 1,
+        "name": "Название форума",
+        "user_id": 2,
+        "created_at": 3434343434
+    }
 }
 ```
 #### Переименование форума
@@ -85,7 +90,12 @@ Content-Type: application/json
 **Ответ**
 ```json
 {
-    "data": {данные форума}
+    "data": {
+        "id": 1,
+        "name": "Название форума",
+        "user_id": 2,
+        "created_at": 3434343434
+    }
 }
 ```
 
@@ -158,7 +168,13 @@ Content-Type: application/json
 **Ответ**
 ```json
 {
-    "data": {данные топика}
+    "data": {
+        "id": 10,
+        "name": "Название топика",
+        "forum_id": 1,
+        "user_id": 2,
+        "created_at": 322323
+    }
 }
 ```
 
@@ -169,7 +185,7 @@ Content-Type: application/json
 {
     "action": "topic.rename",
     "data": {
-        "id": 1,
+        "id": 10,
         "name": "Название топика"
     }
 }
@@ -177,7 +193,13 @@ Content-Type: application/json
 **Ответ**
 ```json
 {
-    "data": {данные топика}
+    "data": {
+        "id": 10,
+        "name": "Название топика",
+        "forum_id": 1,
+        "user_id": 2,
+        "created_at": 322323
+    }
 }
 ```
 
@@ -216,7 +238,22 @@ Content-Type: application/json
 **Ответ**
 ```json
 {
-    "data": [массив топиков]
+    "data": [
+        {
+            "id": 11,
+            "name": "Название топика",
+            "forum_id": 1,
+            "user_id": 2,
+            "created_at": 322323
+        },
+        {
+            "id": 12,
+            "name": "Название топика",
+            "forum_id": 1,
+            "user_id": 2,
+            "created_at": 322323
+        }
+    ]
 }
 ```
 
