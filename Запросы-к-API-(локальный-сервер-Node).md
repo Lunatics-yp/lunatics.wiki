@@ -121,22 +121,24 @@ Content-Type: application/json
     "data": {}
 }
 ```
-**Ответ (значение параметра `data`)**
+**Ответ**
 ```json
-[
-    {
-        "id": 1,
-        "name": "Название форума",
-        "user_id": 1,
-        "created_at": 111154564
-    },
-    {
-        "id": 2,
-        "name": "Название форума 2",
-        "user_id": 10,
-        "created_at": 111154004
-    }
-]
+{
+    "data": [
+        {
+            "id": 2,
+            "name": "Название форума",
+            "user_id": 1,
+            "created_at": 111154564
+        },
+        {
+            "id": 1,
+            "name": "Название форума 2",
+            "user_id": 10,
+            "created_at": 111154004
+        }
+    ]
+}
 ```
 
 ### Топики
@@ -211,24 +213,11 @@ Content-Type: application/json
     }
 }
 ```
-**Ответ (значение параметра `data`)**
+**Ответ**
 ```json
-[
-    {
-        "id": 1,
-        "forum_id": 1,
-        "name": "Название топика 1",
-        "user_id": 1,
-        "created_at": 111154564
-    },
-    {
-        "id": 2,
-        "forum_id": 1,
-        "name": "Название топика 2",
-        "user_id": 10,
-        "created_at": 111154004
-    }
-]
+{
+"data": [массив топиков]
+}
 ```
 
 ### Сообщения
@@ -300,28 +289,15 @@ Content-Type: application/json
 {
     "action": "topic.list",
     "data": {
-        "forum_id": 1
+        "parent_message_id": 1
     }
 }
 ```
-**Ответ (значение параметра `data`)**
+**Ответ**
 ```json
-[
-    {
-        "id": 1,
-        "forum_id": 1,
-        "name": "Название топика 1",
-        "user_id": 1,
-        "created_at": 111154564
-    },
-    {
-        "id": 2,
-        "forum_id": 1,
-        "name": "Название топика 2",
-        "user_id": 10,
-        "created_at": 111154004
-    }
-]
+{
+    "data": [массив сообщений]
+}
 ```
 
 ### Реакции
