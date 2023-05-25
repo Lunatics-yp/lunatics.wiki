@@ -64,7 +64,25 @@ Content-Type: application/json
     }
 }
 ```
-**Ответ (значение параметра `data`)**
+**Ответ**
+```json
+{
+    "data": {данные форума}
+}
+```
+#### Переименование форума
+
+**Запрос**
+```json
+{
+    "action": "forum.rename",
+    "data": {
+        "id": 1,
+        "name": "Название форума"
+    }
+}
+```
+**Ответ**
 ```json
 {
     "data": {данные форума}
@@ -83,11 +101,12 @@ Content-Type: application/json
     }
 }
 ```
-**Ответ (значение параметра `data`)**
+**Ответ**
 ```json
 {
-    "id": 1,
-    "name": "Название форума"
+    "data": {
+        "deleted": boolean
+    }
 }
 ```
 
@@ -134,10 +153,29 @@ Content-Type: application/json
     }
 }
 ```
-**Ответ (значение параметра `data`)**
+**Ответ**
 ```json
 {
-    "id": 1
+    "data": {данные топика}
+}
+```
+
+#### Переименование топика
+
+**Запрос**
+```json
+{
+    "action": "topic.rename",
+    "data": {
+        "id": 1,
+        "name": "Название топика"
+    }
+}
+```
+**Ответ**
+```json
+{
+    "data": {данные топика}
 }
 ```
 
@@ -153,12 +191,10 @@ Content-Type: application/json
     }
 }
 ```
-**Ответ (значение параметра `data`)**
+**Ответ**
 ```json
 {
-    "id": 1,
-    "forum_id": 1,
-    "name": "Название топика"
+    "deleted": boolan
 }
 ```
 
@@ -210,10 +246,29 @@ Content-Type: application/json
     }
 }
 ```
-**Ответ (значение параметра `data`)**
+**Ответ**
 ```json
 {
-    "id": 1
+    "data": {данные сообщения}
+}
+```
+
+#### Изменение сообщения
+
+**Запрос**
+```json
+{
+    "action": "message.edit",
+    "data": {
+        "id": 1,
+        "text": "Текст сообщения"
+    }
+}
+```
+**Ответ**
+```json
+{
+    "data": {данные сообщения}
 }
 ```
 
@@ -229,13 +284,10 @@ Content-Type: application/json
     }
 }
 ```
-**Ответ (значение параметра `data`)**
+**Ответ**
 ```json
 {
-    "id": 1,
-    "topic_id": 1,
-    "parent_message_id": 1,
-    "text": "Текст сообщения"
+    "deleted": boolean
 }
 ```
 
@@ -270,4 +322,43 @@ Content-Type: application/json
         "created_at": 111154004
     }
 ]
+```
+
+### Реакции
+
+#### Установить или изменить реакцию на сообщение
+
+**Запрос**
+```json
+{
+    "action": "reaction.set",
+    "data": {
+        "message_id": 1,
+        "reaction_id": 1
+    }
+}
+```
+**Ответ**
+```json
+{
+    "data": {данные реакции}
+}
+```
+
+#### Убрать реакцию с сообщения
+
+**Запрос**
+```json
+{
+    "action": "reaction.delete",
+    "data": {
+        "message_id": 1
+    }
+}
+```
+**Ответ**
+```json
+{
+    "deleted": boolean
+}
 ```
