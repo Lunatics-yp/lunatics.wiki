@@ -224,13 +224,15 @@ Content-Type: application/json
 
 #### Создание сообщения
 
+Если хотим создать в корне топика, то передаём `"parent_message_id": 0`, а если нужно создать как ответ на другое сообщение, то передаём номер родительского сообщения `"parent_message_id": 10`.
+
 **Запрос**
 ```json
 {
     "action": "message.create",
     "data": {
-        "topic_id": 1,
-        "parent_message_id": 1,
+        "topic_id": 5,
+        "parent_message_id": 10,
         "text": "Текст сообщения"
     }
 }
