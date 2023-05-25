@@ -240,7 +240,14 @@ Content-Type: application/json
 **Ответ**
 ```json
 {
-    "data": {данные сообщения}
+    "data": {
+        "id": 1,
+        "user_id": 2,
+        "text": "Текст сообщения",
+        "topic_id": 5,
+        "parent_message_id": 10,
+        "created_at": 232323232,
+    }
 }
 ```
 
@@ -259,7 +266,14 @@ Content-Type: application/json
 **Ответ**
 ```json
 {
-    "data": {данные сообщения}
+    "data": {
+        "id": 1,
+        "user_id": 2,
+        "text": "Текст сообщения",
+        "topic_id": 10,
+        "parent_message_id": 0,
+        "created_at": 232323232,
+    }
 }
 ```
 
@@ -320,15 +334,19 @@ Content-Type: application/json
 {
     "action": "reaction.set",
     "data": {
-        "message_id": 1,
-        "reaction_id": 1
+        "message_id": 5,
+        "reaction_id": 2
     }
 }
 ```
 **Ответ**
 ```json
 {
-    "data": {данные реакции}
+    "data": {
+        "message_id": 5,
+        "user_id": 20,
+        "reaction_id": 2,
+    }
 }
 ```
 
