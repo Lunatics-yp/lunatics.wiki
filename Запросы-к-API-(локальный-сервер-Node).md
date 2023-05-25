@@ -216,7 +216,7 @@ Content-Type: application/json
 **Ответ**
 ```json
 {
-"data": [массив топиков]
+    "data": [массив топиков]
 }
 ```
 
