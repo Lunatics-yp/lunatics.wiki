@@ -305,7 +305,7 @@ Content-Type: application/json
 **Запрос**
 ```json
 {
-    "action": "topic.list",
+    "action": "message.list",
     "data": {
         "topic_id": 1,
         "parent_message_id": 1
