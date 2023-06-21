@@ -429,3 +429,58 @@ Content-Type: application/json
     "deleted": boolean
 }
 ```
+
+### Лидерборд
+
+#### Добавить запись в лидерборд
+
+**Запрос**
+```json
+{
+    "action": "leaderboard.set",
+    "data": {
+        "isWinner": boolean
+    }
+}
+```
+**Ответ**
+```json
+{
+    "action": "leaderboard.set",
+    "data": {
+        "id": 21,
+        "user_id": 333891,
+        "games": 1,
+        "wins": 1
+    }
+}
+```
+
+#### Получиить лидерборд
+
+Все поля в data необязательные, для запроса можно отправить data = {}, тогда будут применяться по-умолчанию:
+"order": "wins", "limit": 10, "offset" : 0
+
+**Запрос**
+```json
+{
+    "action": "leaderboard.list",
+    "data": {
+        "order": "wins" или "games",
+        "limit": 0,
+        "offset" : 0
+    }
+}
+```
+**Ответ**
+```json
+{
+    "action": "leaderboard.set",
+    "data": {
+        "id": 21,
+        "user_id": 333891,
+        "games": 1,
+        "wins": 1
+    }
+}
+```
