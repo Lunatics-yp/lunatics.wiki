@@ -14,6 +14,7 @@ Content-Type: application/json
 **Список API-endpoints:**
 - `/api/forum` - запросы к сущностям форума
 - `/api/theme` - запросы к сущностям темы
+- `/api/leaderboard` - запросы к сущностям лидерборда
 
 Схема тела запроса.
 
