@@ -475,12 +475,26 @@ Content-Type: application/json
 **Ответ**
 ```json
 {
-    "action": "leaderboard.set",
-    "data": {
-        "id": 21,
-        "user_id": 333891,
-        "games": 1,
-        "wins": 1
-    }
+    "action": "leaderboard.list",
+    "data": [
+        {
+            "id": 21,
+            "user_id": 333891,
+            "wins": 10,
+            "games": 10
+        },
+        {
+            "id": 22,
+            "user_id": 3313321,
+            "wins": 5,
+            "games": 10
+        },
+        {
+            "id": 20,
+            "user_id": 6534,
+            "wins": 2,
+            "games": 10
+        }
+    ]
 }
 ```
